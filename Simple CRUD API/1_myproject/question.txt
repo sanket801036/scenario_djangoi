@@ -1,0 +1,10 @@
+1. Simple CRUD API
+Task: Write a complete Django REST Framework API for a Product model with the fields: name (CharField), description (TextField), and price (DecimalField).
+
+Requirements:
+
+The API should support all CRUD operations (Create, Read, Update, Delete).
+
+Use a ModelViewSet and a ModelSerializer.
+
+All users should be able to view the products, but only authenticated users should be able to create, update, or delete products.
